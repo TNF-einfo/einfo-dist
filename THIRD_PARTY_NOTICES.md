@@ -1,18 +1,18 @@
-# 第三方授權聲明
+# Third-party notices
 
-einfo-dist 的 Releases 裡的上稿程式用到下列開放原始碼元件，元件都沒有修改。各元件的原始碼可從下表的網址取得。
+The submission program in the einfo-dist Releases uses the open-source components below, none of them modified. The source code of each component is available at the URL in the tables.
 
-- Windows（0.10.0 起）：`einfo-submit-windows-x64-py.zip`，內容是 python.org 的官方 embeddable Python、下表套件的 wheel 直接解開，加上上稿程式的原始碼。
-  zip 裡保留 Python 的 `LICENSE.txt` 與各套件的授權檔（在各自的 `*.dist-info/licenses/`）。0.9.x 的 `einfo-submit-windows-x64.exe` 是用 PyInstaller 打包的。
-- Mac：`einfo-submit-macos-arm64`、`einfo-submit-macos-x64`，用 PyInstaller 把下列元件打包成單一執行檔。
+- Windows (from 0.10.0): `einfo-submit-windows-x64-py.zip` contains the official embeddable Python from python.org, the wheels of the packages below unpacked as they are, and the source code of the submission program.
+  The zip keeps Python's `LICENSE.txt` and each package's license files (in its own `*.dist-info/licenses/`). The 0.9.x `einfo-submit-windows-x64.exe` was packaged with PyInstaller.
+- Mac: `einfo-submit-macos-arm64` and `einfo-submit-macos-x64` bundle the components below into a single executable with PyInstaller.
 
-Pillow 的二進位檔另外內含影像函式庫（如 libjpeg-turbo、zlib、libpng、libtiff、libwebp、FreeType、Little CMS、OpenJPEG），
-其授權附在下方 Pillow 的授權全文裡。Windows 版 Python 自帶的函式庫列在「Windows 版 Python 內附的元件」。
+Pillow's binaries also contain image libraries (such as libjpeg-turbo, zlib, libpng, libtiff, libwebp, FreeType, Little CMS and OpenJPEG);
+their licenses are included in Pillow's full license text below. The libraries that come with the Windows build of Python are listed under "Components bundled with Python for Windows".
 
-| 元件 | 版本 | 授權 | 原始碼 |
+| Component | Version | License | Source |
 |---|---|---|---|
-| Python（Windows） | 3.14.10 | PSF-2.0 | https://www.python.org/ |
-| Python（Mac） | arm64 3.11.9、x64 3.11.18 | PSF-2.0 | https://www.python.org/ |
+| Python (Windows) | 3.14.10 | PSF-2.0 | https://www.python.org/ |
+| Python (Mac) | arm64 3.11.9, x64 3.11.18 | PSF-2.0 | https://www.python.org/ |
 | httpx | 0.28.1 | BSD-3-Clause | https://github.com/encode/httpx |
 | httpcore | 1.0.9 | BSD-3-Clause | https://github.com/encode/httpcore |
 | h11 | 0.16.0 | MIT | https://github.com/python-hyper/h11 |
@@ -21,30 +21,30 @@ Pillow 的二進位檔另外內含影像函式庫（如 libjpeg-turbo、zlib、l
 | certifi | 2026.10.23 | MPL-2.0 | https://github.com/certifi/python-certifi |
 | pillow | 13.0.0 | MIT-CMU | https://github.com/python-pillow/Pillow |
 | typing_extensions | 4.16.0 | PSF-2.0 | https://github.com/python/typing_extensions |
-| pyinstaller（只有 Mac） | 6.22.2 | GPL-2.0-or-later，附 bootloader 例外（只有 bootloader 進到程式裡） | https://github.com/pyinstaller/pyinstaller |
+| pyinstaller (Mac only) | 6.22.2 | GPL-2.0-or-later with the bootloader exception (only the bootloader goes into the program) | https://github.com/pyinstaller/pyinstaller |
 
-套件版本是 0.10.0 這一版打包時鎖定的版本，三個平台相同；Windows 的鎖檔另外針對 Python 3.14 產生。
+Package versions are the ones locked when 0.10.0 was built and are the same on all three platforms; the Windows lock file is generated separately for Python 3.14.
 
-## Windows 版 Python 內附的元件
+## Components bundled with Python for Windows
 
-python.org 的 Windows 版 Python 3.14.10 自帶下列函式庫，隨 zip 一起散布。
-OpenSSL（Apache-2.0）、libffi、bzip2、Zstandard 的授權全文，以及 Microsoft Visual C++ 執行階段的散布條件，寫在 zip 裡 Python 的 `LICENSE.txt`。
+The Windows build of Python 3.14.10 from python.org comes with the libraries below, which are distributed in the zip.
+The full license texts of OpenSSL (Apache-2.0), libffi, bzip2 and Zstandard, and the distribution terms of the Microsoft Visual C++ runtime, are in Python's `LICENSE.txt` in the zip.
 
-| 元件 | 版本 | zip 裡的檔 | 授權 | 原始碼 |
+| Component | Version | File in the zip | License | Source |
 |---|---|---|---|---|
-| OpenSSL | 3.5.9 | `libcrypto-3.dll`、`libssl-3.dll` | Apache-2.0 | https://www.openssl.org/ |
-| libffi | 隨 Python 3.14.10 | `libffi-8.dll` | MIT | https://github.com/libffi/libffi |
-| SQLite | 3.50.4 | `sqlite3.dll` | 公有領域 | https://sqlite.org/ |
+| OpenSSL | 3.5.9 | `libcrypto-3.dll`, `libssl-3.dll` | Apache-2.0 | https://www.openssl.org/ |
+| libffi | as shipped with Python 3.14.10 | `libffi-8.dll` | MIT | https://github.com/libffi/libffi |
+| SQLite | 3.50.4 | `sqlite3.dll` | Public domain | https://sqlite.org/ |
 | bzip2 | 1.0.8 | `_bz2.pyd` | bzip2-1.0.6 | https://sourceware.org/bzip2/ |
-| xz（liblzma） | 隨 Python 3.14.10 | `_lzma.pyd` | 0BSD（5.6 以前的版本是公有領域） | https://tukaani.org/xz/ |
+| xz (liblzma) | as shipped with Python 3.14.10 | `_lzma.pyd` | 0BSD (versions before 5.6 are public domain) | https://tukaani.org/xz/ |
 | Zstandard | 1.5.7 | `_zstd.pyd` | BSD-3-Clause | https://github.com/facebook/zstd |
 | mpdecimal | 4.0.0 | `_decimal.pyd` | BSD-2-Clause | https://www.bytereef.org/mpdecimal/ |
 | expat | 2.9.0 | `pyexpat.pyd` | MIT | https://github.com/libexpat/libexpat |
-| zlib-ng（zlib 相容模式） | 相容 zlib 1.3.1 | 編進 `python314.dll` | Zlib | https://github.com/zlib-ng/zlib-ng |
-| libtommath | 隨 Python 3.14.10 | `libtommath.dll` | Unlicense | https://github.com/libtom/libtommath |
-| Microsoft Visual C++ 執行階段 | 14.51.36247.0 | `vcruntime140.dll`、`vcruntime140_1.dll` | Microsoft Distributable Code（條件見 `LICENSE.txt`） | https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist |
+| zlib-ng (zlib compatibility mode) | compatible with zlib 1.3.1 | built into `python314.dll` | Zlib | https://github.com/zlib-ng/zlib-ng |
+| libtommath | as shipped with Python 3.14.10 | `libtommath.dll` | Unlicense | https://github.com/libtom/libtommath |
+| Microsoft Visual C++ runtime | 14.51.36247.0 | `vcruntime140.dll`, `vcruntime140_1.dll` | Microsoft Distributable Code (terms in `LICENSE.txt`) | https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist |
 
-## Python 3.11（Mac；Windows 版 3.14.10 的授權全文在 zip 裡的 `LICENSE.txt`）
+## Python 3.11 (Mac; the full license text for the Windows build 3.14.10 is in `LICENSE.txt` in the zip)
 
 ```
 A. HISTORY OF THE SOFTWARE

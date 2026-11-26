@@ -1,8 +1,10 @@
 # einfo-dist
 
-環境資訊中心（https://e-info.org.tw）編輯工具的發佈處。
+**English** | [繁體中文](README.zh-TW.md)
 
-Releases 放的是「環資編輯助手」的上稿程式（Windows、macOS Apple 晶片、macOS Intel）。程式由編輯助手自動下載，先驗過環資的簽章與檔案雜湊才會執行，不需要、也不建議手動下載。
+Distribution point for the editorial tools of the Environmental Information Center (環境資訊中心, https://e-info.org.tw).
 
-- 編輯助手的安裝檔只從環資內部管道取得，這裡不提供。
-- 發現問題請聯絡環境資訊中心。
+The Releases hold the submission program (`einfo-submit`) used by the e-info editor assistant, for Windows, macOS on Apple silicon, and macOS on Intel. The editor assistant downloads the program on its own and runs it only after checking e-info's signature and the file hash, so there is no need to download it by hand, and we advise against doing so.
+
+- The editor assistant itself is installed only through e-info's internal channels; it is not offered here.
+- If you find a problem, please contact the Environmental Information Center.
